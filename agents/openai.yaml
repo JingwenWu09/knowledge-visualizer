@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识可视化"
+  short_description: "把抽象机制做成可逐步播放的二维关系图或可旋转拆解的三维模型"
+  default_prompt: "用 $knowledge-visualizer 做一张可交互的二维流程图，让我看懂浏览器请求如何往返数据库。"
